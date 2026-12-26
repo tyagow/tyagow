@@ -8,7 +8,7 @@ In 2021 my team had GPT-3 writing exam questions, 20 months before ChatGPT. That
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://tyagow.dev/veto/"><img src="images/veto.jpg" alt="Veto shows the decision first"></a><br><b><a href="https://github.com/tyagow/veto">Veto</a></b><br>A Mac app that cuts a long AI answer down to what needs a decision from you. Open source.</td>
+<td width="33%" valign="top"><a href="https://tyagow.dev/veto/"><img src="images/veto.jpg" alt="Veto shows the decision first"></a><br><b><a href="https://github.com/tyagow/veto">Veto</a></b><br>A Mac app that cuts a long AI answer down to what needs a decision from you. <a href="https://github.com/tyagow/veto/releases/latest">Download</a>, open source.</td>
 <td width="33%" valign="top"><a href="https://flowy.bike/"><img src="images/flowy.jpg" alt="Three riders in the 3D game Flowy.bike"></a><br><b><a href="https://flowy.bike/">Flowy.bike</a></b><br>A 3D dirt jump game that opens in the phone browser. The one with the long hair is me.</td>
 <td width="33%" valign="top"><a href="https://tyagow.dev/ver-por-dentro/"><img src="images/inside.jpg" alt="An electric bike before the camera flies into its battery"></a><br><b><a href="https://tyagow.dev/ver-por-dentro/">Ver por Dentro</a></b><br>Ask how a thing works, and fly into it, down to its atoms.</td>
 </tr>
